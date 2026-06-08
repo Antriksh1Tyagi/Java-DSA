@@ -1,0 +1,38 @@
+1) List :
+
+-ArrayList : it is an array with dynamic size where the size of array increases by 50% of old size , 
+when the no. of elements exceed cuerrent size of the array.
+
+
+
+
+-Linked List : a LinkedList is a linear data structure where elements are not stored in contiguous memory locations. 
+Instead, each element (called a node) contains the data and a reference (pointer) to the next node in the sequence.
+
+-Vectors : 
+
+
+
+2) Set :
+
+-Hash Set
+
+-Tree Set
+
+
+
+3) Queue :
+
+-Priority Queue
+
+-Dequeue
+
+
+
+4) Map : (does not inherit)
+
+-Hash Map
+
+-Tree Map
+
+

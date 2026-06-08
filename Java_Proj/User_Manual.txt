@@ -1,0 +1,45 @@
+ USER MANUAL
+
+# Bank Management System
+
+Purpose:-
+
+The Bank Management System is a Java-based console application used to manage basic banking operations such as account creation, login, deposit, withdrawal, balance inquiry, and transaction history.
+How to Use :-
+
+1. Run the program.
+2. Select Create Account to open a new account.
+3. Enter your name and set a PIN.
+4. Note down the generated account number.
+5. Select Login and enter your account number and PIN.
+6. After login, choose from the following options:
+
+   * Deposit Money
+   * Withdraw Money
+   * Check Balance
+   * View Transaction History
+   * Logout
+7. Select Exit to close the application.
+
+ Features :-
+
+* Account Creation
+* Secure Login using PIN
+* Deposit and Withdrawal Operations
+* Balance Checking
+* Transaction History
+* Automatic Data Saving and Loading using File Handling
+
+ Data Storage :-
+
+All account details are stored in the (file accounts.txt) and are automatically loaded when the program starts.
+
+ Error Messages :-
+
+* Invalid Details – Incorrect account number or PIN.
+* Insufficient Balance – Withdrawal amount exceeds available balance.
+* Invalid Choice – Incorrect menu option selected.
+
+  Exit :-
+
+Choose the Exit option to save all account data and close the application safely.
